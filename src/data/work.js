@@ -3,7 +3,7 @@ export const jobs = [
     dateString: "July 2024 - Present",
     company: "Wizeline",
     role: "Senior Software Developer",
-    techStack: ["NextJS", "GraphQL", "Redis", "React"],
+    techStack: ["NextJS", "GraphQL", "Redis", "React", "TypeScript", "Jest"],
   },
   {
     dateString: "October 2022 - July 2024",

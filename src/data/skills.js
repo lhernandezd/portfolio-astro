@@ -11,6 +11,7 @@ export const skillGroups = [
       "Lit",
       "jQuery",
       "Material-UI",
+      "NewsKit UI",
       "Astro",
     ],
   },
@@ -37,8 +38,13 @@ export const skillGroups = [
       "Firebase",
       "Jest",
       "Cypress",
+      "Nightwatch.js",
       "Vitest",
       "Adobe XD",
     ],
+  },
+  {
+    title: "AI-Assisted Engineering",
+    items: ["Claude", "GitHub Copilot", "OpenAI Codex"],
   },
 ]

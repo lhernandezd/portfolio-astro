@@ -4,7 +4,7 @@ import { useTrail, animated } from "react-spring"
 const items = [
   "Hi I'm Luis.",
   "Senior Software Developer",
-  "with 7+ years of experience,",
+  "with 8 years of experience,",
   "building web & Roku apps.",
 ]
 const config = { mass: 5, tension: 1000, friction: 250 }

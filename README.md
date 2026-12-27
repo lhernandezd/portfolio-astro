@@ -4,7 +4,7 @@ Personal portfolio site for Luis Hernandez, built with [Astro](https://astro.bui
 
 ## Prerequisites
 
-- Node `26.15.1` (see [.nvmrc](.nvmrc);)
+- Node `26.15.1` (see [.nvmrc](.nvmrc))
 
 ## Getting started
 

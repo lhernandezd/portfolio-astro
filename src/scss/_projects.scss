@@ -8,4 +8,8 @@
     grid-gap: 2em 2.25em;
     grid-auto-rows: min-content;
   }
+
+  a.project-card:hover h3 {
+    text-decoration: underline;
+  }
 }

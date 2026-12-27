@@ -66,7 +66,7 @@ const Header = ({ siteTitle }) => {
         </div>
         <div className="content__links">
           {pages.map((page, index) => (
-            <a key={`${page}_${index}`} className="link" href={`#${page}`}>
+            <a key={`${page}_${index}`} className="link" href={`/#${page}`}>
               {`${page[0].toUpperCase()}${page.slice(1)}`}
             </a>
           ))}
@@ -87,7 +87,7 @@ const Header = ({ siteTitle }) => {
           </span>
         </div>
       </nav>
-      {dimensions.width <= 576 && (
+      {dimensions.width < 768 && (
         <>
           <animated.aside
             id="drawer"

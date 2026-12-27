@@ -99,6 +99,10 @@ html {
   }
 }
 
+.not-found h2 {
+  font-family: $font-mono;
+}
+
 /* Pill button (CTA + circular arrow icon) */
 .pill-button {
   @extend %pill;
@@ -149,7 +153,6 @@ html {
     color: $secondary-color;
     text-decoration: none;
   }
-  #gradient,
   .footer__name {
     font-family: $font-mono;
     font-weight: 700;
@@ -186,7 +189,6 @@ html {
     color: $primary-color;
     text-decoration: none;
   }
-  #gradient,
   .footer__name {
     font-family: $font-mono;
     font-weight: 700;
@@ -230,7 +232,7 @@ html {
         font-size: 1.3rem;
         margin: 0;
         margin-left: 10px;
-        @include sm {
+        @include md {
           margin-left: 0px;
         }
       }
@@ -240,20 +242,23 @@ html {
       font-size: 14px;
       display: none;
       .link {
-        padding: 0 30px;
+        padding: 0 16px;
         font-weight: 400;
+        @include lg {
+          padding: 0 30px;
+        }
       }
       .link.link-last {
         padding-right: 0;
       }
-      @include sm {
+      @include md {
         display: block;
       }
     }
     .content__icon {
       font-size: 28px;
       display: flex;
-      @include sm {
+      @include md {
         display: none;
       }
     }
@@ -268,7 +273,7 @@ html {
     padding: 0.5rem 0;
     z-index: 2;
     border-right: 1px solid rgba(128, 128, 128, 0.2);
-    @include sm {
+    @include md {
       display: none;
     }
     .drawer__links {

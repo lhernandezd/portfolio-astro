@@ -2,7 +2,6 @@
   position: relative;
   width: 100%;
   will-change: transform, opacity;
-  overflow: hidden;
   text-align: center;
 }
 
@@ -25,34 +24,22 @@
     pointer-events: none;
   }
   .home__container {
-    height: 350px;
+    min-height: 350px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     .container__text {
       @extend %text;
       font-family: $font-mono;
-      font-size: 70px;
       font-weight: 700;
-      height: 70px;
-      line-height: 70px;
-      @include sm {
-        font-size: 80px;
-        height: 80px;
-        line-height: 80px;
-      }
+      font-size: clamp(2rem, 11vw, 5rem);
+      line-height: 1.2;
     }
     .container__subtext {
       @extend %text;
-      font-size: 22px;
+      font-size: clamp(1.25rem, 5.5vw, 1.875rem);
       font-weight: 300;
-      height: 50px;
-      line-height: 50px;
-      @include sm {
-        font-size: 30px;
-        height: 60px;
-        line-height: 60px;
-      }
+      line-height: 1.8;
     }
   }
 }

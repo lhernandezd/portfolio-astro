@@ -32,10 +32,6 @@ html {
   }
 }
 
-.display-none {
-  display: none;
-}
-
 .main {
   min-height: 630px;
   @include md {
@@ -45,15 +41,6 @@ html {
     padding: 3em 0;
     @include md {
       padding: 5em 0;
-    }
-  }
-  .reveal-on-scroll {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-    &.is-revealed {
-      opacity: 1;
-      transform: translateY(0);
     }
   }
 }
@@ -92,10 +79,10 @@ html {
     grid-column: 6 span;
   }
   .col-4 {
-    grid-column: 4 span;
-  }
-  .col-3 {
-    grid-column: 3 span;
+    grid-column: 6 span;
+    @include md {
+      grid-column: 4 span;
+    }
   }
 }
 
@@ -129,9 +116,6 @@ html {
       color: var(--pill-fg);
     }
   }
-  &--outline .pill-button__arrow {
-    border: 1px solid currentColor;
-  }
 }
 
 /* Section label ("... /About ...") */
@@ -153,10 +137,6 @@ html {
     color: $secondary-color;
     text-decoration: none;
   }
-  .footer__name {
-    font-family: $font-mono;
-    font-weight: 700;
-  }
   --pill-bg: #{$bg-black};
   --pill-fg: #{$secondary-color};
   .pill-button--filled {
@@ -168,10 +148,6 @@ html {
   }
   .header {
     border-bottom-color: rgba(245, 245, 245, 0.12);
-  }
-  .cards__card,
-  .skill-groups__group {
-    border-color: rgba(245, 245, 245, 0.14);
   }
   .work-timeline,
   .work-timeline__row {
@@ -189,10 +165,6 @@ html {
     color: $primary-color;
     text-decoration: none;
   }
-  .footer__name {
-    font-family: $font-mono;
-    font-weight: 700;
-  }
   --pill-bg: #{$bg-white};
   --pill-fg: #{$primary-color};
   .pill-button--filled {
@@ -204,10 +176,6 @@ html {
   }
   .header {
     border-bottom-color: rgba(18, 18, 18, 0.12);
-  }
-  .cards__card,
-  .skill-groups__group {
-    border-color: rgba(18, 18, 18, 0.14);
   }
   .work-timeline,
   .work-timeline__row {
@@ -313,29 +281,8 @@ html {
 .footer__info {
   padding: 1.5em 0;
   width: 100%;
-  position: relative;
-  overflow: hidden;
-  &::before {
-    content: "";
-    position: absolute;
-    top: -220px;
-    right: -220px;
-    width: 440px;
-    height: 440px;
-    border-radius: 50%;
-    border: 1px solid currentColor;
-    opacity: 0.08;
-    pointer-events: none;
-  }
   .footer__info-container {
     text-align: center;
-  }
-  .footer__name {
-    font-size: 2.6rem;
-    margin: 0 0 0.5em;
-    @include sm {
-      font-size: 3.6rem;
-    }
   }
   .footer__contacts {
     @extend %contact-pills;

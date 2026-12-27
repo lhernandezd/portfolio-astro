@@ -1,5 +1,5 @@
 import React, { Fragment, useEffect } from "react"
-import { FaRegMoon, FaRegSun } from "react-icons/fa"
+import { FiMoon, FiSun } from "react-icons/fi"
 
 const Drawer = ({ setOpen, pages, open, theme, toggleTheme }) => {
   useEffect(() => {
@@ -33,7 +33,7 @@ const Drawer = ({ setOpen, pages, open, theme, toggleTheme }) => {
             }
           }}
         >
-          {theme === "light" ? <FaRegMoon /> : <FaRegSun />}
+          {theme === "light" ? <FiMoon /> : <FiSun />}
           {" "}
           {theme === "light" ? "Dark mode" : "Light mode"}
         </span>

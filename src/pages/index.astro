@@ -19,7 +19,7 @@ import { skillGroups } from "../data/skills.js"
   <section class="home">
     <HeroTrail client:load />
     <div class="home__cta">
-      <PillButton href="#projects" label="Projects" />
+      <PillButton href="#projects" label="View projects" />
     </div>
     <div class="home__contacts">
       <CustomLink link="https://github.com/lhernandezd" title="Github" iconName="github" target="_blank" />
@@ -136,12 +136,8 @@ import { skillGroups } from "../data/skills.js"
       </header>
       <div class="grid projects__cards">
         {
-          projects.map((project, index) => (
-            <ProjectCard
-              containerClass={index === 0 ? "col-6" : "col-3"}
-              featured={index === 0}
-              {...project}
-            />
+          projects.map((project) => (
+            <ProjectCard containerClass="col-4" {...project} />
           ))
         }
       </div>

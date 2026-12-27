@@ -36,11 +36,8 @@
   .skill-groups {
     display: flex;
     flex-direction: column;
-    gap: 0.9em;
+    gap: 1.5em;
     .skill-groups__group {
-      @extend %card;
-      border: 1px solid;
-      padding: 1em 1.4em;
       h3 {
         font-family: $font-mono;
         margin: 0 0 0.4em;
@@ -51,11 +48,6 @@
         font-size: 14px;
         font-weight: 300;
         opacity: 0.85;
-      }
-      &:nth-child(1) {
-        background: var(--pill-fg);
-        color: var(--pill-bg);
-        border-color: transparent;
       }
     }
   }

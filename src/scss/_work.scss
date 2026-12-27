@@ -20,11 +20,7 @@
       gap: 0.2em;
       padding: 0.9em 0.5em;
       border-bottom: 1px solid;
-      transition: opacity 0.3s;
       font-size: 14px;
-      &:hover {
-        opacity: 0.6;
-      }
       @include sm {
         grid-template-columns: 1fr 1fr 2fr;
         align-items: center;

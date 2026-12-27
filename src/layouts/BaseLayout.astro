@@ -39,7 +39,6 @@ const pageTitle = `${title} | ${siteMetadata.title}`
       <footer>
         <div class="footer__info">
           <div class="container footer__info-container">
-            <p class="footer__name">{siteMetadata.title}</p>
             <div class="footer__contacts">
               <CustomLink link="https://github.com/lhernandezd" title="Github" iconName="github" target="_blank" />
               <CustomLink link="https://www.linkedin.com/in/luis-david-hernandez/" title="Linkedin" iconName="linkedin" target="_blank" />
@@ -74,26 +73,6 @@ const pageTitle = `${title} | ${siteMetadata.title}`
         } else {
           document.documentElement.style.backgroundColor = "#121212"
         }
-      })()
-    </script>
-    <script is:inline>
-      ;(function () {
-        var sections = document.querySelectorAll(".main > section")
-        var observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("is-revealed")
-                observer.unobserve(entry.target)
-              }
-            })
-          },
-          { rootMargin: "0px 0px -10% 0px" }
-        )
-        sections.forEach(function (section) {
-          section.classList.add("reveal-on-scroll")
-          observer.observe(section)
-        })
       })()
     </script>
   </body>

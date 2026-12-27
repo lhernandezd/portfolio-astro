@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react"
 import Drawer from "./Drawer"
 import useTheme from "../hooks/useTheme"
 import { useSpring, animated } from "react-spring"
-import { FaRegMoon, FaRegSun } from "react-icons/fa"
+import { FiMoon, FiSun } from "react-icons/fi"
 import { IoIosMenu, IoIosClose } from "react-icons/io"
 
 const Header = ({ siteTitle }) => {
@@ -83,7 +83,7 @@ const Header = ({ siteTitle }) => {
               }
             }}
           >
-            {theme === "light" ? <FaRegMoon /> : <FaRegSun />}
+            {theme === "light" ? <FiMoon /> : <FiSun />}
           </span>
         </div>
       </nav>

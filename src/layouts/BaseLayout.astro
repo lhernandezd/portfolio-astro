@@ -40,8 +40,8 @@ const pageTitle = `${title} | ${siteMetadata.title}`
         <div class="footer__info">
           <div class="container footer__info-container">
             <div class="footer__contacts">
-              <CustomLink link="https://github.com/lhernandezd" title="Github" iconName="github" target="_blank" />
-              <CustomLink link="https://www.linkedin.com/in/luis-david-hernandez/" title="Linkedin" iconName="linkedin" target="_blank" />
+              <CustomLink link="https://github.com/lhernandezd" title="GitHub" iconName="github" target="_blank" />
+              <CustomLink link="https://www.linkedin.com/in/luis-david-hernandez/" title="LinkedIn" iconName="linkedin" target="_blank" />
               <CustomLink link="mailto:ldhdv95@gmail.com" title="E-mail" iconName="mail" />
               <CustomLink
                 link="https://drive.google.com/file/d/1cxhPJSJJRl1RR-58q_gL8Ic6XkTBLHEU/view?usp=sharing"
@@ -51,13 +51,7 @@ const pageTitle = `${title} | ${siteMetadata.title}`
                 target="_blank"
               />
             </div>
-            <p class="footer__credit">
-              Handcrafted by{" "}
-              <a target="_blank" href="https://github.com/lhernandezd" rel="noopener noreferrer">
-                Luis Hernández
-              </a>{" "}
-              · Built with Astro · © {new Date().getFullYear()}
-            </p>
+            <p class="footer__credit">© {new Date().getFullYear()} {siteMetadata.title}</p>
           </div>
         </div>
       </footer>

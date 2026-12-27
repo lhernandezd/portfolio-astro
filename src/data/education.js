@@ -1,28 +1,25 @@
 export const educationItems = [
   {
-    title: "Make It Real Bootcamp",
+    title: "Full Stack Bootcamp (JavaScript)",
     dateString: "Aug 2019",
-    description: "Fullstack Bootcamp (JavaScript Orientated).",
     education: {
-      title: "Make it Real",
+      title: "Make It Real",
       link: "https://www.linkedin.com/school/make-it-real-camp/?originalSubdomain=co",
     },
   },
   {
-    title: "Make It Real Bootcamp",
+    title: "Full Stack Bootcamp (Ruby)",
     dateString: "Aug 2018",
-    description: "Fullstack Bootcamp (Ruby Orientated).",
     education: {
-      title: "Make it Real",
+      title: "Make It Real",
       link: "https://www.linkedin.com/school/make-it-real-camp/?originalSubdomain=co",
     },
   },
   {
-    title: "Electrical and Electronics Engineering",
+    title: "B.S. Electrical and Electronics Engineering",
     dateString: "Sept 2017",
-    description: "Bachelor of Science, Electrical and Electronics Engineering.",
     education: {
-      title: "Universidad Del Norte",
+      title: "Universidad del Norte",
       link: "https://www.uninorte.edu.co/web/ingenieria-electronica",
     },
   },

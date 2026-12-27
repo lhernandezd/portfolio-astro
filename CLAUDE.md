@@ -59,14 +59,6 @@ duplicated here.
 
 - `/add-entry` — add a new work/education/teaching card entry
 - `/new-page` — scaffold a new static page
-- `/adversarial-review` — run the frontend-developer + ui-ux-designer +
-  qa agents over a diff, with QA adversarially verifying their findings
-
-## Review agents
-
-Invoke on demand for a change/PR/file — review only, they don't edit:
-
-- `frontend-developer` — architecture, code quality, correctness, perf
-- `ui-ux-designer` — visual/responsive/accessibility review (uses the
-  browser preview tools against the running dev server)
-- `qa` — bug hunting + adversarial verification of other agents' claims
+- `/review` — review a change for code, design/accessibility, and bugs.
+  One lead does the work and starts subagents only when they add
+  something; its checklists live in `.claude/skills/review/`

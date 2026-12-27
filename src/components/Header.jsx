@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react"
 import Drawer from "./Drawer"
 import useTheme from "../hooks/useTheme"
 import { useSpring, animated } from "react-spring"
-import { FaRegMoon, FaRegSun } from "react-icons/fa"
+import { FiMoon, FiSun } from "react-icons/fi"
 import { IoIosMenu, IoIosClose } from "react-icons/io"
 
 const Header = ({ siteTitle }) => {
@@ -66,7 +66,7 @@ const Header = ({ siteTitle }) => {
         </div>
         <div className="content__links">
           {pages.map((page, index) => (
-            <a key={`${page}_${index}`} className="link" href={`#${page}`}>
+            <a key={`${page}_${index}`} className="link" href={`/#${page}`}>
               {`${page[0].toUpperCase()}${page.slice(1)}`}
             </a>
           ))}
@@ -83,11 +83,11 @@ const Header = ({ siteTitle }) => {
               }
             }}
           >
-            {theme === "light" ? <FaRegMoon /> : <FaRegSun />}
+            {theme === "light" ? <FiMoon /> : <FiSun />}
           </span>
         </div>
       </nav>
-      {dimensions.width <= 576 && (
+      {dimensions.width < 768 && (
         <>
           <animated.aside
             id="drawer"

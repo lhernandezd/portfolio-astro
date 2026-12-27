@@ -19,11 +19,11 @@ import { skillGroups } from "../data/skills.js"
   <section class="home">
     <HeroTrail client:load />
     <div class="home__cta">
-      <PillButton href="#projects" label="Projects" />
+      <PillButton href="#projects" label="View projects" />
     </div>
     <div class="home__contacts">
-      <CustomLink link="https://github.com/lhernandezd" title="Github" iconName="github" target="_blank" />
-      <CustomLink link="https://www.linkedin.com/in/luis-david-hernandez/" title="Linkedin" iconName="linkedin" target="_blank" />
+      <CustomLink link="https://github.com/lhernandezd" title="GitHub" iconName="github" target="_blank" />
+      <CustomLink link="https://www.linkedin.com/in/luis-david-hernandez/" title="LinkedIn" iconName="linkedin" target="_blank" />
       <CustomLink link="mailto:ldhdv95@gmail.com" title="E-mail" iconName="mail" />
       <CustomLink
         link="https://drive.google.com/file/d/1cxhPJSJJRl1RR-58q_gL8Ic6XkTBLHEU/view?usp=sharing"
@@ -38,29 +38,22 @@ import { skillGroups } from "../data/skills.js"
   <section id="about" class="about">
     <div class="about__container">
       <header>
-        <p class="section-label">... /Get to know me ...</p>
         <h2>About</h2>
       </header>
       <div class="container__info">
         <div class="info__description">
           <p class="info__location">Bogotá, Colombia (GMT-5)</p>
           <p>
-            I'm a Senior Software Developer at Wizeline, with 8 years of
-            experience building scalable web applications and streaming
-            channels for Roku, using JavaScript/TypeScript, React, Next.js,
-            Node.js, BrightScript, and REST/GraphQL APIs. I focus on
-            delivering high-performance, maintainable user experiences, and
-            I lean on AI-assisted engineering workflows (Claude, GitHub
-            Copilot, and Codex) to speed up delivery, refactoring, and
-            testing.
+            At Wizeline, I build scalable web applications and streaming
+            channels for Roku. I focus on delivering high-performance,
+            maintainable user experiences, and I use AI-assisted engineering
+            workflows to speed up delivery, refactoring, and testing.
           </p>
           <p>
             My path started in electronics engineering at Universidad del
             Norte, but a bootcamp with Make It Real showed me software
-            development was where I wanted to be. Since then I've picked up
-            React, Next.js, Node.js, and GraphQL along the way, and I'm still
-            passionate about solving complex technical challenges alongside
-            goal-driven teams.
+            development was where I wanted to be. I'm still passionate about
+            solving complex technical challenges alongside goal-driven teams.
           </p>
           <p>
             Outside of work, I'm an amateur photographer, tennis player, and
@@ -74,7 +67,11 @@ import { skillGroups } from "../data/skills.js"
                 skillGroups.map((group) => (
                   <div class="skill-groups__group">
                     <h3>{group.title}</h3>
-                    <p>{group.items.join(" / ")}</p>
+                    <ul>
+                      {group.items.map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ul>
                   </div>
                 ))
               }
@@ -97,17 +94,8 @@ import { skillGroups } from "../data/skills.js"
   <section id="work" class="work">
     <div class="work__container">
       <header>
-        <p class="section-label">... /Career path ...</p>
-        <h2>My Work</h2>
+        <h2>Work</h2>
       </header>
-      <div class="work__info">
-        Here's a timeline of where I've worked over the years. To see some
-        of the things I've actually built, check out the{" "}
-        <a class="work__info-link" href="#projects">
-          Projects
-        </a>{" "}
-        section below.
-      </div>
       <div class="work-timeline">
         {
           jobs.map((job) => (
@@ -116,10 +104,7 @@ import { skillGroups } from "../data/skills.js"
               <span class="work-timeline__company">{job.company}</span>
               <span class="work-timeline__role">
                 {job.role}
-                <span class="work-timeline__tech">
-                  {" "}
-                  — {job.techStack.join(", ")}
-                </span>
+                <span class="work-timeline__tech">{job.techStack.join(", ")}</span>
               </span>
             </div>
           ))
@@ -131,17 +116,12 @@ import { skillGroups } from "../data/skills.js"
   <section id="projects" class="projects">
     <div class="projects__container">
       <header>
-        <p class="section-label">... /Selected work ...</p>
         <h2>Projects</h2>
       </header>
       <div class="grid projects__cards">
         {
-          projects.map((project, index) => (
-            <ProjectCard
-              containerClass={index === 0 ? "col-6" : "col-3"}
-              featured={index === 0}
-              {...project}
-            />
+          projects.map((project) => (
+            <ProjectCard containerClass="col-4" {...project} />
           ))
         }
       </div>
@@ -151,7 +131,6 @@ import { skillGroups } from "../data/skills.js"
   <section id="education" class="education">
     <div class="education__container">
       <header>
-        <p class="section-label">... /Background ...</p>
         <h2>Education</h2>
       </header>
       <div class="grid education__cards">
@@ -167,7 +146,6 @@ import { skillGroups } from "../data/skills.js"
   <section id="teaching" class="work">
     <div class="work__container">
       <header>
-        <p class="section-label">... /Mentorship ...</p>
         <h2>Teaching</h2>
       </header>
       <div class="grid work__cards">

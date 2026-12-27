@@ -3,11 +3,11 @@ export const skillGroups = [
     title: "Frontend",
     items: [
       "React",
-      "NextJS",
+      "Next.js",
       "TypeScript",
-      "Javascript",
+      "JavaScript",
       "HTML",
-      "SCSS / SASS",
+      "SCSS",
       "Lit",
       "jQuery",
       "Material-UI",
@@ -18,12 +18,12 @@ export const skillGroups = [
   {
     title: "Backend",
     items: [
-      "NodeJS",
+      "Node.js",
       "NestJS",
       "Express",
       "GraphQL",
       "Python",
-      "Ruby On Rails",
+      "Ruby on Rails",
       "BrightScript",
       "SceneGraph",
     ],
@@ -31,7 +31,7 @@ export const skillGroups = [
   {
     title: "Data & Tools",
     items: [
-      "git",
+      "Git",
       "PostgreSQL",
       "MongoDB",
       "Redis",

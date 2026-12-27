@@ -1,24 +1,21 @@
 export const projects = [
   {
     title: "SimpleLegal",
-    link: "https://simplelegalapp.co",
     year: "2019",
-    description: "Worked as Fullstack developing a desktop legal process application.",
+    description: "Built a desktop legal process application as a full-stack developer.",
     techStack: ["React", "Material-UI", "Firebase"],
   },
   {
     title: "ColorBeats",
     link: "https://colorbeats.co",
     year: "2019",
-    description: "Worked as a Web developer for an eCommerce website using Shopify.",
+    description: "Developed an e-commerce website on Shopify.",
     techStack: ["Ruby on Rails", "HTML"],
   },
   {
     title: "Ela Sustentable",
-    link: "https://elasustentable.com",
     year: "2019",
-    description:
-      "Worked as Front-end developing a web application for an industrial engineering company.",
-    techStack: ["React", "SASS"],
+    description: "Built a web application for an industrial engineering company.",
+    techStack: ["React", "Sass"],
   },
 ]

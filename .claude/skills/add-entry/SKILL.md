@@ -16,12 +16,12 @@ Add a new entry to one of the data-driven sections on the single page
    - Work entries (timeline only — see the "Work vs. Projects" note in
      `CLAUDE.md` before adding a job here): `dateString`, `company`,
      `role`, `techStack: [...]`
-   - Project entries: `title`, `link`, `year`, `description`,
-     `techStack: [...]`
+   - Project entries: `title`, `link` (omit if the site is offline),
+     `year`, `description`, `techStack: [...]`
    - Teaching entries: `title`, `dateString`, `company: { name, link }`
      (omit `company` entirely for an "in development" entry), `description`,
      `list: { title, items: [...] }`
-   - Education entries: `title`, `dateString`, `description`,
+   - Education entries: `title`, `dateString`,
      `education: { title, link }`
 3. Add the new object to the relevant array in that data file, matching
    existing ordering (most recent first) — don't touch

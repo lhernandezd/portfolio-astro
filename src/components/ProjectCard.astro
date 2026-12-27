@@ -1,23 +1,35 @@
 ---
+import { HiOutlineExternalLink } from "react-icons/hi"
+
 interface Props {
   containerClass: string
   title: string
+  link?: string
   year: string
   description: string
   techStack: string[]
-  featured?: boolean
 }
 
-const { containerClass, title, year, description, techStack, featured = false } = Astro.props
+const { containerClass, title, link, year, description, techStack } = Astro.props
+
+const Card = link ? "a" : "div"
+const linkProps = link ? { href: link, target: "_blank", rel: "noopener noreferrer" } : {}
 ---
 
-<div class={`${containerClass} cards__card project-card${featured ? " project-card--featured" : ""}`}>
+<Card class={`${containerClass} cards__card project-card`} {...linkProps}>
   <div class="card__info">
-    <h3>{title}</h3>
+    <h3>
+      {title}
+      {link && (
+        <span class="link__icon">
+          <HiOutlineExternalLink aria-label="(opens in a new tab)" />
+        </span>
+      )}
+    </h3>
     <p class="info__date">{year}</p>
     <p class="info__description">{description}</p>
     <div class="project-card__tags">
       {techStack.map((tech) => <span class="project-card__tag">{tech}</span>)}
     </div>
   </div>
-</div>
+</Card>

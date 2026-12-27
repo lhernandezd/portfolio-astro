@@ -4,14 +4,13 @@ import { HiOutlineArrowRight } from "react-icons/hi"
 interface Props {
   href: string
   label: string
-  variant?: "filled" | "outline"
   target?: string
 }
 
-const { href, label, variant = "filled", target } = Astro.props
+const { href, label, target } = Astro.props
 ---
 
-<a href={href} target={target} rel={target === "_blank" ? "noopener noreferrer" : undefined} class={`pill-button pill-button--${variant}`}>
+<a href={href} target={target} rel={target === "_blank" ? "noopener noreferrer" : undefined} class={`pill-button pill-button--filled`}>
   <span>{label}</span>
   <span class="pill-button__arrow">
     <HiOutlineArrowRight />

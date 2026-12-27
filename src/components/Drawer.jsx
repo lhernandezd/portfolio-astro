@@ -1,5 +1,5 @@
 import React, { Fragment, useEffect } from "react"
-import { FaRegMoon, FaRegSun } from "react-icons/fa"
+import { FiMoon, FiSun } from "react-icons/fi"
 
 const Drawer = ({ setOpen, pages, open, theme, toggleTheme }) => {
   useEffect(() => {
@@ -13,7 +13,7 @@ const Drawer = ({ setOpen, pages, open, theme, toggleTheme }) => {
           <a
             key={page}
             className="link"
-            href={`#${page}`}
+            href={`/#${page}`}
             tabIndex={open ? 0 : -1}
             onClick={() => setOpen(false)}
           >
@@ -33,7 +33,7 @@ const Drawer = ({ setOpen, pages, open, theme, toggleTheme }) => {
             }
           }}
         >
-          {theme === "light" ? <FaRegMoon /> : <FaRegSun />}
+          {theme === "light" ? <FiMoon /> : <FiSun />}
           {" "}
           {theme === "light" ? "Dark mode" : "Light mode"}
         </span>

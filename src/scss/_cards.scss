@@ -12,10 +12,8 @@
 }
 
 .cards__card {
-  @extend %card;
-  border: 1px solid;
   position: relative;
-  padding: 1.2rem 1.5rem;
+  align-self: start;
   .card__info {
     h3 {
       font-family: $font-mono;
@@ -56,6 +54,5 @@
   @extend %pill;
   font-size: 12px;
   padding: 4px 12px;
-  border: 1px solid currentColor;
-  opacity: 0.8;
+  background: rgba(128, 128, 128, 0.16);
 }
